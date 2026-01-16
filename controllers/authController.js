@@ -50,7 +50,13 @@ const login = async (req, res) => {
       };
 
       // we are creating cookie here 
-      res.cookie("token", token, options).status(200).json({
+      // res.cookie("token", token, options).status(200).json({
+      //   success:true,
+      //   token,
+      //   userEntry,
+      //   message:"Login successful, jwt & cookie created"
+      // });
+         res.status(200).json({
         success:true,
         token,
         userEntry,

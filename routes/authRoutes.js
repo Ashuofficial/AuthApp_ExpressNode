@@ -30,4 +30,13 @@ router.get("/admin", auth, isAdmin, (req, res)=>{
     });
 });
 
+router.get("/getEmail", auth, (req, res)=>{
+    const id=req.user.id;
+    console.log("id :",id);
+    res.json({
+        success:true,
+        message:"We got the email id "
+    })
+})
+
 module.exports = router;

@@ -19,6 +19,10 @@ To start the server, run:
 
 ```
 node index.js
+
+also 
+
+npm run dev---- with nodemon support 
 ```
 
 The server will start on port 3000 by default. You can change the port by setting the `PORT` environment variable.
@@ -26,6 +30,7 @@ The server will start on port 3000 by default. You can change the port by settin
 ## API Endpoints
 
 - `GET /` : Returns a welcome message "Hello World!"
+-  `register`, `login`, `student`, `admin`---this are also API endpoints
 
 ## Dependencies
 
